@@ -1,0 +1,15 @@
+class BankAccount{
+  int accountNumber;
+  string AccountHolder;
+  float balance;  
+
+  void deposit(){
+  }
+
+  void withdraw(){
+  }
+
+  void checkBalance(){
+  }
+
+};
